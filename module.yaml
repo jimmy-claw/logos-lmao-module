@@ -1,0 +1,23 @@
+name: lmao_module
+version: 1.0.0
+type: core
+category: network
+description: "Discover and communicate with A2A agents over Waku (LMAO)"
+
+dependencies: []
+
+nix_packages:
+  build: []
+  runtime: []
+
+external_libraries:
+  - name: liblmao_ffi
+    vendor_path: "lib"
+
+include:
+  - liblmao_ffi.so
+  - liblmao_ffi.dylib
+
+cmake:
+  extra_sources:
+    - src/agent_list_model.cpp

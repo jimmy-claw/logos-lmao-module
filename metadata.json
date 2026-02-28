@@ -1,0 +1,17 @@
+{
+  "name": "lmao_module",
+  "version": "1.0.0",
+  "description": "LMAO — discover and communicate with A2A agents over Waku",
+  "author": "jimmy-claw",
+  "type": "network",
+  "main": "lmao_module_plugin",
+  "dependencies": [],
+  "include": ["liblmao_ffi.so", "liblmao_ffi.dylib"],
+  "ui": {
+    "component": "LmaoView",
+    "qmlUrl": "qrc:/lmao/LmaoView.qml",
+    "contextProperties": ["lmaoAgentModel", "lmaoModule"],
+    "title": "LMAO",
+    "icon": "\uD83E\uDD16"
+  }
+}
